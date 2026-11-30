@@ -1,6 +1,7 @@
 # Vythos MCP Server
 
 [![mcptry](https://mcptry.com/badge/tech.vythos/mcp)](https://mcptry.com/servers/tech.vythos/mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tech-vythos-mcp-es3d2v?v=d13694ac72f188552599ef741dc08948)](https://m8ven.ai/mcp/tech-vythos-mcp-es3d2v?s=readme)
 
 Official MCP (Model Context Protocol) documentation and client configuration for **[Vythos](https://vythos.tech)** — the shared client Playbook and context layer for freelancers, consultants, and small agencies that syncs client rates, rules, and past work directly into Claude, ChatGPT, Copilot, Gemini, and Cursor.
 
