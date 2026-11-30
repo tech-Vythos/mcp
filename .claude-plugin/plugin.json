@@ -1,0 +1,22 @@
+{
+  "name": "vythos",
+  "version": "1.0.0",
+  "description": "Your clients' rules, rates and past work in Claude Code: loads them before client work and checks the draft before it goes out.",
+  "author": {
+    "name": "Vythos",
+    "email": "michael@vythos.tech",
+    "url": "https://vythos.tech"
+  },
+  "homepage": "https://doc.vythos.tech",
+  "repository": "https://github.com/tech-Vythos/mcp",
+  "license": "MIT",
+  "icon": "assets/vythos-logo-512.png",
+  "privacyPolicyUrl": "https://vythos.tech/privacy",
+  "keywords": ["playbook", "client-context", "agency", "freelance", "rules", "memory"],
+  "mcpServers": {
+    "vythos": {
+      "type": "http",
+      "url": "https://api.vythos.tech/api/mcp/sse"
+    }
+  }
+}

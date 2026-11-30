@@ -64,7 +64,24 @@ Create or edit `.vscode/mcp.json`:
 }
 ```
 
-### Claude Code
+### Claude Code (plugin — recommended)
+
+Installs the connection and the Vythos skill (when to load the rules, check the
+draft and report back) in one step:
+
+```bash
+claude plugin marketplace add tech-Vythos/mcp
+claude plugin install vythos@vythos
+```
+
+Or, inside Claude Code: `/plugin install vythos --marketplace tech-Vythos/mcp`.
+
+Then type `/mcp`, choose `vythos` and press **Authenticate** to sign in. No key
+needed. The skill lives in [`skills/vythos/SKILL.md`](./skills/vythos/SKILL.md)
+and matches [vythos.tech/skill.md](https://vythos.tech/skill.md); change both
+together.
+
+### Claude Code (connection only, with a key)
 
 ```bash
 claude mcp add --transport http vythos https://api.vythos.tech/api/mcp/sse \
