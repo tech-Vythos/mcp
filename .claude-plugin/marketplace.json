@@ -1,0 +1,19 @@
+{
+  "name": "vythos",
+  "owner": {
+    "name": "Vythos",
+    "email": "michael@vythos.tech"
+  },
+  "metadata": {
+    "description": "The official Vythos plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "vythos",
+      "source": "./",
+      "description": "Your clients' rules, rates and past work in Claude Code: loads them before client work and checks the draft before it goes out.",
+      "homepage": "https://doc.vythos.tech",
+      "category": "productivity"
+    }
+  ]
+}
